@@ -13,13 +13,61 @@ to be able to automatically create these releases, which uses
 Cliff](https://decisions.seedcase-project.org/why-changelog-with-git-cliff/) to
 generate the changelog based on the commit messages.
 
-Because releases are created based on commit messages, a new release is created
-quite often---sometimes several times in a day. This also means that any
-individual release will not have many changes within it. Below is a list of the
-releases we've made so far, along with what was changed within each release.
+While releases could be created based on commit messages at any time interval,
+even automatically whenever a pull request is merged, we instead manually
+trigger releases. This gives us control over when we feel enough has changed or
+after a focused period of work where we decide to release any changes.
 
-Commits from bots, like `dependabot` or `pre-commit-ci`, are not included in the
-changelog.
+Below is a list of the releases we've made so far, along with what was changed
+within each release. Commits from bots, like `dependabot`, are not included in
+the changelog.
+
+## [0.11.0](https://github.com/seedcase-project/t-squared/compare/0.10.9..0.11.0) - 2026-12-15
+
+### ✨ Features
+
+- Use Pixi for software dependency management
+  [#161](https://github.com/seedcase-project/t-squared/pull/161)
+  ([e4081e7](https://github.com/seedcase-project/t-squared/commit/e4081e73080df127a4dae211aaf4cb06130a35ab))
+
+### 🐛 Fixes
+
+- Ignore Quarto-specific files in `.gitignore`
+  [#155](https://github.com/seedcase-project/t-squared/pull/155)
+  ([c0a59c4](https://github.com/seedcase-project/t-squared/commit/c0a59c433952298d54c84e7976b2538166cb2536))
+- Remove `max_line_length` in EditorConfig
+  [#156](https://github.com/seedcase-project/t-squared/pull/156)
+  ([99c8a1b](https://github.com/seedcase-project/t-squared/commit/99c8a1bf1ebc18118339ec1ba64170cee97783b9))
+- Stop Quarto website build after 20 minutes
+  [#159](https://github.com/seedcase-project/t-squared/pull/159)
+  ([777935d](https://github.com/seedcase-project/t-squared/commit/777935d3e7159ff3c5dedf4555f9116c45e39e25))
+- Exclude citation includes from being formatted
+  [#163](https://github.com/seedcase-project/t-squared/pull/163)
+  ([c2d3f63](https://github.com/seedcase-project/t-squared/commit/c2d3f636f5a508b4b2f85dc7abb72a45a1e4142c))
+
+### ♻️ Refactor
+
+- Switch to manual trigger for releasing to GitHub
+  [#153](https://github.com/seedcase-project/t-squared/pull/153)
+  ([982680c](https://github.com/seedcase-project/t-squared/commit/982680cacc598092733fd9ae778ff7d0b06b81dc))
+- Switch to prek for pre-commit hooks
+  [#152](https://github.com/seedcase-project/t-squared/pull/152)
+  ([e78d26f](https://github.com/seedcase-project/t-squared/commit/e78d26f303ceae027ff8463f17d950e5e15d67b9))
+- Improve appearance of CHANGELOG (mostly formatting)
+  [#154](https://github.com/seedcase-project/t-squared/pull/154)
+  ([0bb22c9](https://github.com/seedcase-project/t-squared/commit/0bb22c925b16cffd82c6a62e882df51cc3329eef))
+- Remove use of gitmoji in VS Code settings
+  [#149](https://github.com/seedcase-project/t-squared/pull/149)
+  ([5629335](https://github.com/seedcase-project/t-squared/commit/562933599bb3b0a84718df46a70f7a3d30787051))
+- Switch to `extend-*` in `panache.toml`
+  [#158](https://github.com/seedcase-project/t-squared/pull/158)
+  ([affeb10](https://github.com/seedcase-project/t-squared/commit/affeb10ca9ac5b0d3febfde02d80777b3a818291))
+- Set Dependabot to less volume and frequency of PRs
+  [#157](https://github.com/seedcase-project/t-squared/pull/157)
+  ([d67d9bc](https://github.com/seedcase-project/t-squared/commit/d67d9bc6548a69c927a966d46592073d7506bfb4))
+- Match release workflow name with other repos
+  [#164](https://github.com/seedcase-project/t-squared/pull/164)
+  ([f3f1088](https://github.com/seedcase-project/t-squared/commit/f3f10882936ae842a610176586f6e6ec6115a9a2))
 
 ## [0.10.9](https://github.com/seedcase-project/t-squared/compare/0.10.8..0.10.9) - 2026-10-16
 
