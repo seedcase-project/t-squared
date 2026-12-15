@@ -13,19 +13,20 @@ If you would like to contribute content, please check out our
 on how we work and develop. It is a regularly evolving document, so is at
 various states of completion.
 
-To contribute to `t-squared`, you first need to install
-[uv](https://docs.astral.sh/uv/) and
-[justfile](https://just.systems/man/en/packages.html). We use uv and justfile to
-manage our project, such as to run checks and test the template. Both the uv and
-justfile websites have a more detailed guide on using uv, but below are some
-simple instructions to get you started.
+To contribute to `t-squared`, you first need to [install
+Pixi](https://pixi.prefix.dev/latest/installation/). We use Pixi to manage the
+software dependencies of the project. With Pixi you'd install
+[justfile](https://just.systems), which we use to manage our project, such as to
+run checks and test the template. Both the Pixi and justfile websites have a
+more detailed guide on using Pixi, but below are some simple instructions to get
+you started.
 
 It's easiest to first [install
-uv](https://docs.astral.sh/uv/getting-started/installation/) and then install
-justfile with uv. Once you've installed uv, install justfile by running:
+Pixi](https://pixi.prefix.dev/latest/installation/) and then install justfile
+with Pixi. Once you've installed Pixi, install justfile by running:
 
 ```bash
-uv tool install rust-just
+pixi global install just
 ```
 
 We keep all our development workflows in the `justfile`, so you can explore it
@@ -60,10 +61,11 @@ squashed into one commit.
 
 Creating a new release is done manually by directly triggering the
 `.github/workflow/release-github.yml` workflow. This is done easily with the
-[`gh`](https://cli.github.com) CLI while in the project's working directory:
+[`gh`](https://cli.github.com) CLI while in the project's working directory
+(through Pixi):
 
 ```bash
-gh workflow run release-github.yml
+pixi run gh workflow run release-github.yml
 ```
 
 ## :file_folder: Explanation of files and folders
@@ -99,6 +101,8 @@ as explains a bit more about them and what they are used for.
 - `.editorconfig`: Editor configuration file for
   [EditorConfig](https://editorconfig.org/) to maintain consistent coding styles
   across different editors and IDEs.
+- `pixi.toml` and `pixi.lock`: These are [Pixi](https://pixi.prefix.dev/latest/)
+  configuration files that track what packages the project uses.
 - `CITATION.cff`: Structured citation metadata for your project when archived on
   [Zenodo](https://zenodo.org/) and used by GitHub to display the citation
   information on the repository page. This is used to add the metadata to Zenodo

@@ -28,7 +28,7 @@ the template project. The name should be something short and meaningful, ideally
 lowercase, with `-` instead of spaces, and no special characters.
 
 ```bash {filename="Terminal"}
-uvx copier copy gh:seedcase-project/t-squared NAME
+copier copy gh:seedcase-project/t-squared NAME
 ```
 
 The `copy` command uses the template on GitHub (`gh:`) at the
@@ -50,7 +50,7 @@ Next, copy and paste the command below. The `.` means "use the template in the
 current directory":
 
 ```bash {filename="Terminal"}
-uvx copier copy gh:seedcase-project/t-squared .
+copier copy gh:seedcase-project/t-squared .
 ```
 
 See the comment above in the "Creating a new template project" section about the

@@ -48,8 +48,8 @@ questions, some of these features may not be included in the created project:
   very easy to set up.
 - Includes an [EditorConfig](https://editorconfig.org/) file to ensure
   consistent formatting across different editors.
-- High level, system and program management with
-  [uv](https://decisions.seedcase-project.org/why-uv/).
+- High level, system and software management with
+  [Pixi](https://pixi.prefix.dev/latest/).
 - GitHub workflows for automatically adding Pull Requests and Issues to a
   project board.
 - Pull Request template for easy creation of new Pull Requests.

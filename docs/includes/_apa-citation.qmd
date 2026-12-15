@@ -1,0 +1,3 @@
+Johnston L.W. (2026). t-squared: An opinionated template for creating and
+developing Copier templates DOI: 10.5281/zenodo.19757318 URL:
+<https://t-squared.seedcase-project.org>
