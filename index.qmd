@@ -31,7 +31,7 @@ questions, some of these features may not be included in the created project:
   Commits](https://decisions.seedcase-project.org/why-conventional-commits/).
 - Uses a [MIT](https://decisions.seedcase-project.org/why-mit-license/) license
   for the template.
-- Run checks with [pre-commit](https://pre-commit.com/) hooks to ensure
+- Run checks with [prek pre-commit](https://prek.j178.dev) hooks to ensure
   consistent formatting and style across the project. It includes checks for
   credentials, typos, and file formatting.
 - Optionally uses the

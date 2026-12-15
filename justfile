@@ -28,11 +28,11 @@ list-todos:
   --exclude=justfile \
   "TODO" .
 
-# Install the pre-commit hooks
+# Install or update the prek pre-commit hooks
 install-precommit:
-  uvx pre-commit install
-  uvx pre-commit autoupdate
-  uvx pre-commit run --all-files
+  prek install
+  prek run --all-files
+  prek update
 
 # Update (or add if not present) the Quarto seedcase-theme extension
 update-quarto-theme:
