@@ -63,15 +63,13 @@ If you use this project in your work, please cite it as follows:
 
 Johnston L.W. (2026). t-squared: An opinionated template for creating
 and developing Copier templates DOI: 10.5281/zenodo.19757318 URL:
-https://t-squared.seedcase-project.org
+<https://t-squared.seedcase-project.org>
 
 Or as a BibTeX entry:
 
-    @misc{YourReferenceHere,
-    author = {Johnston, Luke William},
-    doi = {10.5281/zenodo.19757318},
-    month = {4},
-    title = {t-squared: An opinionated template for creating and developing Copier templates},
-    url = {https://t-squared.seedcase-project.org},
-    year = {2026}
-    }
+``` bibtex
+@misc{YourReferenceHere, author = {Johnston, Luke William}, doi =
+{10.5281/zenodo.19757318}, month = {4}, title = {t-squared: An opinionated
+template for creating and developing Copier templates}, url =
+{<https://t-squared.seedcase-project.org}>, year = {2026} }
+```

@@ -28,3 +28,6 @@ site
 
 # Cache folders
 *_cache/
+# pixi environments
+.pixi/*
+!.pixi/config.toml

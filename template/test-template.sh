@@ -28,15 +28,14 @@ template_dir="$(pwd)"
 #
 # 1. Template directory
 # 2. Destination directory
-copy () {
+copy() {
   # '-r HEAD' means use the HEAD, including uncommitted changes.
-  uvx copier copy $1 $2 \
+  pixi run copier copy $1 $2 \
     -r HEAD \
     --defaults \
     --data NAME1=$NAME1 \
     --data NAME2=$NAME2 \
-    # --data other_question="fixed_answer" \
-    --overwrite
+    --overwrite # --data other_question="fixed_answer" \
 }
 
 # Pre-test setup -----
@@ -59,7 +58,7 @@ echo "Testing copy for new projects when: 'NAME1'='$NAME1', 'NAME2'='$NAME2' ---
     rm .gitignore &&
     git add . &&
     git commit --quiet -m "test: preparing to recopy from the template" &&
-    uvx copier recopy \
+    pixi run copier recopy \
       -r HEAD \
       --defaults \
       --overwrite &&

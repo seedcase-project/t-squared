@@ -18,13 +18,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
-      - name: Set up uv
-        uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
+      - uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
         with:
-          enable-cache: true
-
-      - name: Install justfile
-        run: uv tool install rust-just
+          pixi-version: v0.83.0
 
       # Set this user so that the checks create Git commits.
       - name: Set bot user
@@ -34,7 +30,7 @@ jobs:
 
       # TODO: Confirm name of recipe to check template creation.
       - name: Check template creation
-        run: just test-all
+        run: pixi run just test-all
 
   check-typos:
     runs-on: ubuntu-latest

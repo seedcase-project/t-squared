@@ -46,14 +46,10 @@ This project is licensed under the [MIT License](LICENSE.md).
 
 If you use this project in your work, please cite it as follows:
 
-```{python}
-#| output: asis
-
-!uvx --quiet cffconvert --format apalike
-```
+{{< include docs/includes/_apa-citation.qmd >}}
 
 Or as a BibTeX entry:
 
-```{python}
-!uvx --quiet cffconvert --format bibtex
+```bibtex
+{{< include docs/includes/_bibtex-citation.qmd >}}
 ```
