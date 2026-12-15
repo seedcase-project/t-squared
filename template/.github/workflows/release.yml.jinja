@@ -1,16 +1,15 @@
-name: Release
+name: Release to GitHub
 
 on:
-  push:
-    branches:
-      - main
+  # Manually trigger, e.g. via `gh workflow run release-github.yml`
+  workflow_dispatch:
 
 # Limit token permissions for security
 permissions: read-all
 
 jobs:
   release:
-    if: "!startsWith(github.event.head_commit.message, 'build: 🔖 update version')"
+    if: "!startsWith(github.event.head_commit.message, 'build: update project version')"
     runs-on: ubuntu-latest
     # To generate releases, this job needs write access to the repository contents.
     permissions:
@@ -92,6 +91,11 @@ jobs:
           version=$(cog get-version)
           # Remove logging from git-cliff.
           RUST_LOG='none' uvx git-cliff --latest --output RELEASE_NOTES.md --strip all
+          # Longer line-width to prevent wrapping
+          uvx --from panache-cli panache format \
+            RELEASE_NOTES.md \
+            --quiet \
+            --option line-width=1000
           gh release create "${version}" \
             --title "Release ${version}" \
             --notes-file RELEASE_NOTES.md
