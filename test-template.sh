@@ -26,7 +26,7 @@ template_dir="$(pwd)"
 # 2. Destination directory
 copy() {
   # '-r HEAD' means use the HEAD, including uncommitted changes.
-  pixi pixi run copier copy $1 $2 \
+  pixi run copier copy $1 $2 \
     -r HEAD \
     --defaults \
     --data for_seedcase=$for_seedcase \
