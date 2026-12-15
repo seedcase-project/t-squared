@@ -12,8 +12,7 @@ Release](https://img.shields.io/github/v/release/seedcase-project/t-squared.svg)
 [![Build
 website](https://github.com/seedcase-project/t-squared/actions/workflows/build-website.yml/badge.svg)](https://github.com/seedcase-project/t-squared/actions/workflows/build-website.yml)
 [![CodeQL](https://github.com/seedcase-project/t-squared/actions/workflows/github-code-scanning/codeql/badge.svg?branch=main)](https://github.com/seedcase-project/t-squared/actions/workflows/github-code-scanning/codeql)
-[![pre-commit.ci
-status](https://results.pre-commit.ci/badge/github/seedcase-project/t-squared/main.svg)](https://results.pre-commit.ci/latest/github/seedcase-project/t-squared/main)
+[![pre-commit](https://github.com/seedcase-project/t-squared/actions/workflows/autofix.yml/badge.svg)](https://github.com/seedcase-project/t-squared/actions/workflows/autofix.yml)
 [![lifecycle](https://lifecycle.r-lib.org/articles/figures/lifecycle-experimental.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 [![Project Status: Active – The project has reached a stable, usable
 state and is being actively
