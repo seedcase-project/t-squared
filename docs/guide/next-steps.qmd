@@ -77,7 +77,7 @@ instructions on how to set up GitHub Apps, secrets, and variables. Ideally the
 secrets and variables should be set up in the organization settings. The
 specific workflows in this template that require this additional setup are:
 
-- The workflow `.github/workflows/release.yml` requires the
+- The workflow `.github/workflows/release-github.yml` requires the
   [auto-release-token](https://github.com/apps/auto-release-token) GitHub App,
   which is specific to the Seedcase Project, as well as a creating a GitHub
   secret called `UPDATE_VERSION_TOKEN` and a variable called
