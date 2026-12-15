@@ -17,6 +17,8 @@ _temp/
 /.quarto/
 docs/.quarto/
 **/*.quarto_ipynb
+*_files/
+site_libs/
 
 # Website generation
 _site
