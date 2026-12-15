@@ -58,6 +58,14 @@ pull request title to follow that format. That's because we use squash merges
 when merging pull requests, so all other commits in the pull request will be
 squashed into one commit.
 
+Creating a new release is done manually by directly triggering the
+`.github/workflow/release-github.yml` workflow. This is done easily with the
+[`gh`](https://cli.github.com) CLI while in the project's working directory:
+
+```bash
+gh workflow run release-github.yml
+```
+
 ## :file_folder: Explanation of files and folders
 
 This list describes the default files that are included in the template as well
