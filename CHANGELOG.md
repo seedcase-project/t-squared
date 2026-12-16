@@ -22,6 +22,14 @@ Below is a list of the releases we've made so far, along with what was changed
 within each release. Commits from bots, like `dependabot`, are not included in
 the changelog.
 
+## [0.11.1](https://github.com/seedcase-project/t-squared/compare/0.11.0..0.11.1) - 2026-12-16
+
+### 🐛 Fixes
+
+- Add missing `pixi.toml` to template
+  [#165](https://github.com/seedcase-project/t-squared/pull/165)
+  ([9989ae6](https://github.com/seedcase-project/t-squared/commit/9989ae67a1f21026789eef575e63d24be16c32da))
+
 ## [0.11.0](https://github.com/seedcase-project/t-squared/compare/0.10.9..0.11.0) - 2026-12-15
 
 ### ✨ Features
