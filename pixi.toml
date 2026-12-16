@@ -1,9 +1,6 @@
 [workspace]
-authors = ["Luke W. Johnston <lwjohnst@gmail.com>"]
 channels = ["https://prefix.dev/brads-forge", "conda-forge"]
-name = "t-squared"
-platforms = ["linux-64"]
-version = "0.1.0"
+platforms = ["linux-64", "osx-64", "win-64"]
 
 [tasks]
 
