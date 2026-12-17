@@ -22,6 +22,17 @@ Below is a list of the releases we've made so far, along with what was changed
 within each release. Commits from bots, like `dependabot`, are not included in
 the changelog.
 
+## [0.11.2](https://github.com/seedcase-project/t-squared/compare/0.11.1..0.11.2) - 2026-12-17
+
+### 🐛 Fixes
+
+- Allow bump commit to build website
+  [#166](https://github.com/seedcase-project/t-squared/pull/166)
+  ([e79944c](https://github.com/seedcase-project/t-squared/commit/e79944c9ad7e5d09744c5a2bfc99b84468f9a2f0))
+- Add `timeout-minutes` to website build workflow
+  [#167](https://github.com/seedcase-project/t-squared/pull/167)
+  ([82cf55b](https://github.com/seedcase-project/t-squared/commit/82cf55bd03f38f7a11d1763938da88dbf82c1569))
+
 ## [0.11.1](https://github.com/seedcase-project/t-squared/compare/0.11.0..0.11.1) - 2026-12-16
 
 ### 🐛 Fixes
